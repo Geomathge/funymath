@@ -1,0 +1,6 @@
+{
+  "name": "ხალისიანი მათემატიკა",
+  "description": "ინტერაქტიული მათემატიკური აპლიკაცია I კლასის მოსწავლეებისთვის - რიცხვების შეცნობა, მიმატება-გამოკლება, რიცხვითი ღერძი და ლოგიკური ამოცანები.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
